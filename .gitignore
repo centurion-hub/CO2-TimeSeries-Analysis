@@ -1,0 +1,65 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VS Code / Visual Studio
+.vscode/
+.spyproject/
+.pydevproject
+.vs/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Python cache
+*.cache
+
+# Logs
+*.log
+
+# Environment files
+*.env
+*.ini
+*.cfg
+
+# Ignore data files except explicitly included
+*.csv
+*.txt
+*.dat
+
+# Allow specific files
+!co2.csv
