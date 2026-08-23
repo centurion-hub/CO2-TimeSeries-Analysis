@@ -26,14 +26,14 @@ This project is implemented in Python and can be run locally.
 ## Files in This Repository
 
 - `CO2_Analysis.py` — Main analysis script (time series pipeline)
-- `co2.csv` — Raw CO₂ dataset (daily measurements)
+- `co2.csv` — Raw weekly CO₂ measurements from Mauna Loa Observatory
 - `README.md` — Project documentation
 
 ---
 
 ## Dataset Description & Source
 
-The dataset used in this project contains daily atmospheric CO₂ measurements collected at:
+The dataset used in this project contains weekly atmospheric CO₂ measurements collected at:
 
 **Mauna Loa Observatory (MLO), Hawaii**  
 Operated by the **NOAA Global Monitoring Laboratory (NOAA-GML)**.
